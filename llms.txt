@@ -1,0 +1,26 @@
+# incodebiz
+
+> I’m Cristian Pinto, and incodebiz is what I build on my own. I’m co-founder and CTO of Enso, the AI Mode for online stores. incodebiz is the brand of my company, Cristian Tech and Consulting SL.
+
+## Projects
+
+- Shape Armies is a strategy game for iPhone, in development and not released. Matches last up to five minutes against the computer: with one finger you lead your hero and army across a fogged map to take gold mines and break the rival base. It has 10 campaign levels and 5 heroes, each with two powers you aim by tapping where they land. A match is saved as its seed and your orders, so it can be replayed exactly. Purchases only change how things look: I simulated 2,000 matches per advantage, and the side that starts one level up takes 85 matches out of 100.
+- How I build it: I play on my iPhone and say what to change. AI agents change the code and the level numbers, then run the tests. They use a command-line tool of the game for levels, texts, tests and matches, and anything risky waits for a yes that only I can give. AI agents wrote most of the game’s changes.
+- Skimpage is a tool for explaining documents. It simplifies the content, picks a format for the kind of content (a decision, some data, a status) and draws the page, with what matters first and the detail folded below. A page of tables and text counts as a failure. I use it for my own explanations. The website, https://skimpage.com, is in closed beta.
+- Solto (formerly inbox) is an iPhone app for quick notes. I record or type a note. My Mac sends it to a model that transcribes and sorts it, and when the model can’t make sense of the note it writes a question back to me. Saving the note, the app, the queue, the states and the reminders are ordinary code. Only I use it, and it is not published.
+
+I build these projects by directing AI agents that write and test the code, and a model from another company reviews each change (in the example on the page, Claude Opus 5.6 from Anthropic builds and GPT-6.3 Astra from OpenAI reviews). I decide what gets done and check the result, and each correction I make becomes a rule the agents read next time.
+
+Wherever I can, I use AI to build programs that give the same answer every time. A model can answer the same question in different ways, and running it again and again costs money. Where a program has to understand what someone writes in their own words, the model still runs.
+
+To find out whether one hero in Shape Armies was too strong, the agents simulated matches between players of several skill levels (213,000 simulated matches in total across all the balance experiments). The first tweak only fixed the matches between very good players, so I have not applied it.
+
+## Company
+
+- The legal name is Cristian Tech and Consulting SL. The registry details are in the legal notice.
+- I founded the company and run it. Everything it makes is a product of my own. More about me at https://cristianpinto.com/
+- Email hi@incodebiz.com
+
+## Pages
+
+- [Español](https://incodebiz.com/) / [English](https://incodebiz.com/en.html)
